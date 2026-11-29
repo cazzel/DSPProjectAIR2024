@@ -1,0 +1,7 @@
+numpy==2.5.3
+scipy==1.18.1
+soundfile==0.14.0
+matplotlib==3.11.2
+pandas==3.0.6
+# Note: Official ITU-T P.862 PESQ-NB (pesq 0.0.4 C engine) is compiled directly
+# into c_src/pesq_lib.dll and loaded automatically by scripts/metrics.py via ctypes.

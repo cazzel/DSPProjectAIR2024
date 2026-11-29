@@ -1,0 +1,16 @@
+# Ignore raw datasets & large audio files (Panduan Umum Sec 5.5)
+data/
+processed/
+*.wav
+*.raw
+!ccs_project/DSP_Kelompok_B_DSK6416/qdig_in_stereo.raw
+
+# Ignore build intermediates & Python caches
+__pycache__/
+*.pyc
+*.obj
+*.o
+*.exe
+*.dll
+backup/
+_github_repo/
