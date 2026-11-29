@@ -1,0 +1,377 @@
+******************************************************************************
+               TMS320C6x Linker PC v7.4.18                     
+******************************************************************************
+>> Linked Fri Nov 20 16:50:49 2026
+
+OUTPUT FILE NAME:   <C:\Users\USER\workspace_v6_2\DSP_Kelompok_B\ccs_project\build_mem_sweep\L64\nlms_L64.out>
+ENTRY POINT SYMBOL: "_c_int00"  address: 00006020
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  L2RAM                 00000000   00100000  000083f0  000f7c10  RWIX
+  EMIFBCE0              60000000   04000000  00000000  04000000  RWIX
+  EMIFBCE1              64000000   04000000  00000000  04000000  RWIX
+  EMIFBCE2              68000000   04000000  00000000  04000000  RWIX
+  EMIFBCE3              6c000000   04000000  00000000  04000000  RWIX
+  EMIFACE0              80000000   10000000  00000000  10000000  RWIX
+  EMIFACE1              90000000   10000000  00000000  10000000  RWIX
+  EMIFACE2              a0000000   10000000  00000000  10000000  RWIX
+  EMIFACE3              b0000000   10000000  00000000  10000000  RWIX
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.data      0    00000000    00000000     UNINITIALIZED
+
+.pinit     0    00000000    00000000     UNINITIALIZED
+
+.algtext   0    00000000    00003580     
+                  00000000    00002260     nlms_intr.obj (.algtext)
+                  00002260    00001320     nlms_plain.obj (.algtext)
+
+.text      0    00003580    00002c20     
+                  00003580    00000500     main_dsk6416.obj (.text)
+                  00003a80    000003c0     dsk6416bsl.lib : dsk6416.obj (.text)
+                  00003e40    00000300     dsk_audio.obj (.text)
+                  00004140    000002c0     rts6400.lib : imath64.obj (.text:__divull)
+                  00004400    00000220     dsk6416bsl.lib : dsk6416_aic23_opencodec.obj (.text)
+                  00004620    00000220                    : dsk6416_aic23_registers.obj (.text)
+                  00004840    000001e0     csl6416.lib : csl_mcbsp.obj (.text:_MCBSP_reset)
+                  00004a20    000001e0                 : csl.obj (.text:__CSL_init)
+                  00004c00    000001a0                 : csl_irq.obj (.text:_mux2Tables)
+                  00004da0    000001a0     dsk6416bsl.lib : dsk6416_led.obj (.text)
+                  00004f40    00000120     csl6416.lib : csl_timer.obj (.text:_TIMER_open)
+                  00005060    00000120                 : csl_timer.obj (.text:_TIMER_reset)
+                  00005180    00000100     rts6400.lib : divi.obj (.text:__divi)
+                  00005280    00000100                 : memset.obj (.text:_memset)
+                  00005380    00000100     dsk6416bsl.lib : dsk6416_aic23_setfreq.obj (.text)
+                  00005480    000000e0     csl6416.lib : csl_mcbsp.obj (.text:_MCBSP_open)
+                  00005560    000000e0                 : csl_mcbsp.obj (.text:_MCBSP_start)
+                  00005640    000000e0     rts6400.lib : autoinit.obj (.text:__auto_init)
+                  00005720    000000e0                 : memcpy64.obj (.text:_memcpy)
+                  00005800    000000c0     csl6416.lib : csl_mcbsp.obj (.text:_MCBSP_config)
+                  000058c0    000000c0     rts6400.lib : strasg.obj (.text:__strasg)
+                  00005980    000000c0                 : exit.obj (.text:_exit)
+                  00005a40    000000a0     csl6416.lib : csl_emifa.obj (.text:_EMIFA_config)
+                  00005ae0    000000a0                 : csl_emifb.obj (.text:_EMIFB_config)
+                  00005b80    000000a0     rts6400.lib : cpy_tbl.obj (.text:_copy_in)
+                  00005c20    000000a0     dsk6416bsl.lib : dsk6416_aic23_read.obj (.text)
+                  00005cc0    000000a0                    : dsk6416_aic23_write.obj (.text)
+                  00005d60    00000080     csl6416.lib : csl_irq.obj (.text:__IRQ_init)
+                  00005de0    00000080     rts6400.lib : cpp_init.obj (.text:___TI_cpp_init)
+                  00005e60    00000080                 : llshift.obj (.text:__llshl)
+                  00005ee0    00000080     dsk6416bsl.lib : dsk6416_dip.obj (.text)
+                  00005f60    00000060     rts6400.lib : llshift.obj (.text:__llshru)
+                  00005fc0    00000060                 : imath64.obj (.text:__subcull)
+                  00006020    00000060                 : boot.obj (.text:_c_int00)
+                  00006080    00000040                 : args_main.obj (.text:__args_main)
+                  000060c0    00000020     csl6416.lib : csl.obj (.text:_CSL6416_LIB_)
+                  000060e0    00000020                 : csl_mcbsp.obj (.text:_MCBSP_read)
+                  00006100    00000020                 : csl_mcbsp.obj (.text:_MCBSP_rrdy)
+                  00006120    00000020                 : csl_mcbsp.obj (.text:_MCBSP_write)
+                  00006140    00000020                 : csl_mcbsp.obj (.text:_MCBSP_xrdy)
+                  00006160    00000020     rts6400.lib : exit.obj (.text:_abort)
+                  00006180    00000020     csl6416.lib : csl_irq.obj (.text)
+
+.stack     0    000061a0    00001000     UNINITIALIZED
+                  000061a0    00000008     rts6400.lib : boot.obj (.stack)
+                  000061a8    00000ff8     --HOLE--
+
+.algdata   0    000071a0    00000b90     
+                  000071a0    00000b50     main_dsk6416.obj (.algdata) [fill = 0]
+                  00007cf0    00000040     nlms_intr.obj (.algdata)
+
+.cinit     0    00007d30    0000035c     
+                  00007d30    0000012c     csl6416.lib : csl_irq.obj (.cinit)
+                  00007e5c    00000004     --HOLE-- [fill = 0]
+                  00007e60    0000007c                 : csl_mcbsp.obj (.cinit)
+                  00007edc    00000004     --HOLE-- [fill = 0]
+                  00007ee0    0000006c     main_dsk6416.obj (.cinit)
+                  00007f4c    00000004     --HOLE-- [fill = 0]
+                  00007f50    0000005c     csl6416.lib : csl_timer.obj (.cinit)
+                  00007fac    00000004     --HOLE-- [fill = 0]
+                  00007fb0    0000003c                 : csl.obj (.cinit)
+                  00007fec    00000004     --HOLE-- [fill = 0]
+                  00007ff0    0000002c     rts6400.lib : exit.obj (.cinit)
+                  0000801c    00000004     --HOLE-- [fill = 0]
+                  00008020    00000028     dsk6416bsl.lib : dsk6416_aic23_setfreq.obj (.cinit)
+                  00008048    0000001c                    : dsk6416_aic23_registers.obj (.cinit)
+                  00008064    00000004     --HOLE-- [fill = 0]
+                  00008068    0000001c     dsk_audio.obj (.cinit)
+                  00008084    00000004     --HOLE-- [fill = 0]
+                  00008088    00000004     (.pad.cinit) [fill = 0]
+
+.far       0    00008090    0000020e     UNINITIALIZED
+                  00008090    00000100     csl6416.lib : csl_irq.obj (.far)
+                  00008190    00000054                 : csl_mcbsp.obj (.far)
+                  000081e4    00000004     dsk6416bsl.lib : dsk6416.obj (.far)
+                  000081e8    00000030     csl6416.lib : csl_timer.obj (.far)
+                  00008218    00000028                 : csl.obj (.far)
+                  00008240    00000020     dsk6416bsl.lib : dsk6416_aic23_setfreq.obj (.far)
+                  00008260    00000014                    : dsk6416_aic23_registers.obj (.far)
+                  00008274    00000014     dsk_audio.obj (.far)
+                  00008288    0000000c     rts6400.lib : exit.obj (.far)
+                  00008294    00000008     dsk6416bsl.lib : dsk6416_aic23_opencodec.obj (.far)
+                  0000829c    00000002                    : dsk6416_led.obj (.far)
+
+.const     0    000082a0    00000130     
+                  000082a0    000000c0     dsk6416bsl.lib : dsk6416.obj (.const)
+                  00008360    00000070                    : dsk6416_aic23_opencodec.obj (.const)
+
+.bss       0    000083d0    00000026     UNINITIALIZED
+                  000083d0    00000024     main_dsk6416.obj (.bss)
+                  000083f4    00000002     dsk_audio.obj (.bss)
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address    name
+--------   ----
+000083d0   $bss
+000083d0   .bss
+00000000   .data
+00003580   .text
+00006160   C$$EXIT
+000060c0   _CSL6416_LIB_
+00008294   _DSK6416_AIC23_codeccontrolhandle
+00008298   _DSK6416_AIC23_codecdatahandle
+0000477c   _DSK6416_AIC23_config
+00004400   _DSK6416_AIC23_openCodec
+00005c20   _DSK6416_AIC23_read
+0000473c   _DSK6416_AIC23_rget
+00004620   _DSK6416_AIC23_rset
+00005380   _DSK6416_AIC23_setFreq
+00005cc0   _DSK6416_AIC23_write
+00005ee4   _DSK6416_DIP_get
+00005ee0   _DSK6416_DIP_init
+00004da0   _DSK6416_LED_init
+00004de8   _DSK6416_LED_off
+00004e54   _DSK6416_LED_on
+00004ec0   _DSK6416_LED_toggle
+00003d6c   _DSK6416_getVersion
+00003a80   _DSK6416_init
+00003c30   _DSK6416_rget
+00003c68   _DSK6416_rset
+000081e4   _DSK6416_version
+00003cb0   _DSK6416_wait
+00003d20   _DSK6416_waitusec
+00005a40   _EMIFA_config
+00005ae0   _EMIFB_config
+00005800   _MCBSP_config
+00005480   _MCBSP_open
+000060e0   _MCBSP_read
+00004840   _MCBSP_reset
+00006100   _MCBSP_rrdy
+00005560   _MCBSP_start
+00006120   _MCBSP_write
+00006140   _MCBSP_xrdy
+00004f40   _TIMER_open
+00005060   _TIMER_reset
+00004a20   __CSL_init
+00008188   __IRQ_dispatchTable
+000080c0   __IRQ_eventTable
+00006180   __IRQ_hookFetchPacket
+00005d60   __IRQ_init
+00008148   __IRQ_intTable
+000081d8   __MCBSP_hDev0
+000081dc   __MCBSP_hDev1
+000081e0   __MCBSP_hDev2
+000071a0   __STACK_END
+00001000   __STACK_SIZE
+000081e8   __TIMER_deviceTable
+00008214   __TIMER_hBios
+0000820c   __TIMER_hDev0
+00008210   __TIMER_hDev1
+00000001   __TI_args_main
+00005de0   ___TI_cpp_init
+00008290   ___TI_enable_exit_profile_output
+ffffffff   ___TI_pprof_out_hndl
+ffffffff   ___TI_prof_data_size
+ffffffff   ___TI_prof_data_start
+ffffffff   ___binit__
+000083d0   ___bss__
+ffffffff   ___c_args__
+00007d30   ___cinit__
+00000000   ___data__
+00000000   ___edata__
+000083f6   ___end__
+000061a0   ___etext__
+ffffffff   ___pinit__
+00003580   ___text__
+00006080   __args_main
+00005640   __auto_init
+00005180   __c6xabi_divi
+00008288   __cleanup_ptr
+00005180   __divi
+00004140   __divull
+0000828c   __dtors_ptr
+00005e60   __llshl
+00005f60   __llshru
+000061a0   __stack
+000058c0   __strasg
+00005fc0   __subcull
+00006160   _abort
+00004080   _audio_init
+00003f24   _audio_read
+00003ed8   _audio_write
+00006020   _c_int00
+00005b80   _copy_in
+00003ebc   _dip_down
+00005980   _exit
+000083d4   _g_block_count
+000083e0   _g_cycles_avg
+000083d8   _g_cycles_last
+000083dc   _g_cycles_max
+00007650   _g_nlms_params
+000071a0   _g_nlms_state
+000083d0   _g_overrun_count
+00007c70   _g_w_view
+00007670   _inPP
+00003e40   _led_show
+00003580   _main
+00005720   _memcpy
+00005280   _memset
+00002968   _nlms_block
+00001188   _nlms_block_intr
+00000000   _nlms_block_intr_recip
+00002478   _nlms_block_q15only
+00002420   _nlms_get_weights_q15
+00002260   _nlms_init
+00007a70   _outPP
+ffffffff   binit
+00007d30   cinit
+00000000   edata
+000083f6   end
+000061a0   etext
+ffffffff   pinit
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address    name
+--------   ----
+00000000   .data
+00000000   ___data__
+00000000   ___edata__
+00000000   _nlms_block_intr_recip
+00000000   edata
+00000001   __TI_args_main
+00001000   __STACK_SIZE
+00001188   _nlms_block_intr
+00002260   _nlms_init
+00002420   _nlms_get_weights_q15
+00002478   _nlms_block_q15only
+00002968   _nlms_block
+00003580   .text
+00003580   ___text__
+00003580   _main
+00003a80   _DSK6416_init
+00003c30   _DSK6416_rget
+00003c68   _DSK6416_rset
+00003cb0   _DSK6416_wait
+00003d20   _DSK6416_waitusec
+00003d6c   _DSK6416_getVersion
+00003e40   _led_show
+00003ebc   _dip_down
+00003ed8   _audio_write
+00003f24   _audio_read
+00004080   _audio_init
+00004140   __divull
+00004400   _DSK6416_AIC23_openCodec
+00004620   _DSK6416_AIC23_rset
+0000473c   _DSK6416_AIC23_rget
+0000477c   _DSK6416_AIC23_config
+00004840   _MCBSP_reset
+00004a20   __CSL_init
+00004da0   _DSK6416_LED_init
+00004de8   _DSK6416_LED_off
+00004e54   _DSK6416_LED_on
+00004ec0   _DSK6416_LED_toggle
+00004f40   _TIMER_open
+00005060   _TIMER_reset
+00005180   __c6xabi_divi
+00005180   __divi
+00005280   _memset
+00005380   _DSK6416_AIC23_setFreq
+00005480   _MCBSP_open
+00005560   _MCBSP_start
+00005640   __auto_init
+00005720   _memcpy
+00005800   _MCBSP_config
+000058c0   __strasg
+00005980   _exit
+00005a40   _EMIFA_config
+00005ae0   _EMIFB_config
+00005b80   _copy_in
+00005c20   _DSK6416_AIC23_read
+00005cc0   _DSK6416_AIC23_write
+00005d60   __IRQ_init
+00005de0   ___TI_cpp_init
+00005e60   __llshl
+00005ee0   _DSK6416_DIP_init
+00005ee4   _DSK6416_DIP_get
+00005f60   __llshru
+00005fc0   __subcull
+00006020   _c_int00
+00006080   __args_main
+000060c0   _CSL6416_LIB_
+000060e0   _MCBSP_read
+00006100   _MCBSP_rrdy
+00006120   _MCBSP_write
+00006140   _MCBSP_xrdy
+00006160   C$$EXIT
+00006160   _abort
+00006180   __IRQ_hookFetchPacket
+000061a0   ___etext__
+000061a0   __stack
+000061a0   etext
+000071a0   __STACK_END
+000071a0   _g_nlms_state
+00007650   _g_nlms_params
+00007670   _inPP
+00007a70   _outPP
+00007c70   _g_w_view
+00007d30   ___cinit__
+00007d30   cinit
+000080c0   __IRQ_eventTable
+00008148   __IRQ_intTable
+00008188   __IRQ_dispatchTable
+000081d8   __MCBSP_hDev0
+000081dc   __MCBSP_hDev1
+000081e0   __MCBSP_hDev2
+000081e4   _DSK6416_version
+000081e8   __TIMER_deviceTable
+0000820c   __TIMER_hDev0
+00008210   __TIMER_hDev1
+00008214   __TIMER_hBios
+00008288   __cleanup_ptr
+0000828c   __dtors_ptr
+00008290   ___TI_enable_exit_profile_output
+00008294   _DSK6416_AIC23_codeccontrolhandle
+00008298   _DSK6416_AIC23_codecdatahandle
+000083d0   $bss
+000083d0   .bss
+000083d0   ___bss__
+000083d0   _g_overrun_count
+000083d4   _g_block_count
+000083d8   _g_cycles_last
+000083dc   _g_cycles_max
+000083e0   _g_cycles_avg
+000083f6   ___end__
+000083f6   end
+ffffffff   ___TI_pprof_out_hndl
+ffffffff   ___TI_prof_data_size
+ffffffff   ___TI_prof_data_start
+ffffffff   ___binit__
+ffffffff   ___c_args__
+ffffffff   ___pinit__
+ffffffff   binit
+ffffffff   pinit
+
+[117 symbols]
