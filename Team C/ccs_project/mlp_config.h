@@ -1,0 +1,11 @@
+
+#ifndef MLP_CONFIG_H
+#define MLP_CONFIG_H
+
+#define W1_SCALE 14824.935546875
+#define W2_SCALE 18472.236328125
+#define W3_SCALE 27464.935546875
+
+#define LOGIT_SCALE 4096
+
+#endif

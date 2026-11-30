@@ -1,0 +1,24 @@
+# CCS / Eclipse Build Output
+Debug/
+Release/
+*.obj
+*.d
+*.out
+*.map
+*.hex
+*.xml
+*.bin
+*.exe
+
+# CCS Metadata & temporary files
+.metadata/
+.launches/
+dvt/
+RemoteSystemsTempFiles/
+.settings/
+*.log
+
+# Python / Colab cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
